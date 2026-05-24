@@ -1,0 +1,152 @@
+REM Section 1: Input and simple operations
+INPUT a
+INPUT b
+LET sum = a + b
+LET diff = a - b
+LET prod = a * b
+LET quot = a / b
+LET neg = -a
+PRINT sum
+PRINT diff
+PRINT prod
+PRINT quot
+PRINT neg
+
+REM Section 2: Operator priority
+LET expr1 = a + b * 3
+LET expr2 = (a + b) * 1
+LET expr3 = a - b - 1
+LET expr4 = a / b * 2
+PRINT expr1
+PRINT expr2
+PRINT expr3
+PRINT expr4
+
+REM Section 3: Comparison operations in WHILE
+LET i = 1
+WHILE i <= 3
+    PRINT i
+    LET i = i + 1
+WEND
+
+LET x = 5
+WHILE x > 0
+    PRINT x
+    LET x = x - 1
+WEND
+
+REM Section 4: WHILE loop - sum from a to b
+LET i = a
+LET sum_range = 0
+WHILE i <= b
+    LET sum_range = sum_range + i
+    LET i = i + 1
+WEND
+PRINT sum_range
+
+REM Section 5: Complex expressions
+LET complex = (a + b) * (a - b) + a * b
+LET complex = complex / 2
+PRINT complex
+
+REM Section 6: IF statement test
+IF a > b THEN PRINT a
+IF b > a THEN PRINT b
+IF a <= b THEN PRINT a
+
+REM Section 7: Factorial
+INPUT n
+LET factorial = 1
+LET k = 1
+WHILE k <= n
+    LET factorial = factorial * k
+    LET k = k + 1
+WEND
+PRINT factorial
+
+REM Section 8: Fibonacci
+INPUT fib_n
+LET fib_a = 0
+LET fib_b = 1
+LET fib_i = 1
+WHILE fib_i <= fib_n
+    LET fib_temp = fib_a + fib_b
+    LET fib_a = fib_b
+    LET fib_b = fib_temp
+    LET fib_i = fib_i + 1
+WEND
+PRINT fib_a
+
+REM Section 9: Unary minus and brackets
+LET unary1 = - - a
+LET unary2 = -a + b
+LET unary3 = -(a + b)
+LET unary4 = -a * -b
+PRINT unary1
+PRINT unary2
+PRINT unary3
+PRINT unary4
+
+REM Section 10: Countdown loop
+LET counter = 10
+WHILE counter > 0
+    LET counter = counter - 1
+    IF counter = 5 THEN PRINT counter
+WEND
+PRINT counter
+
+REM Section 11: Sum of squares
+INPUT n_sq
+LET sum_sq = 0
+LET j = 1
+WHILE j <= n_sq
+    LET sq_temp = j * j
+    LET sum_sq = sum_sq + sq_temp
+    LET j = j + 1
+WEND
+PRINT sum_sq
+
+REM Section 12: Sum of cubes
+INPUT m
+LET diff_cube = 0
+LET p = 1
+WHILE p <= m
+    LET cube = p * p * p
+    LET diff_cube = diff_cube + cube
+    LET p = p + 1
+WEND
+PRINT diff_cube
+
+REM Section 13: Division and check
+LET div_test = a / b
+LET check = div_test * b
+PRINT div_test
+PRINT check
+
+REM Section 14: 100 iterations counter
+LET big_counter = 0
+LET big_i = 0
+WHILE big_i < 100
+    LET big_counter = big_counter + 1
+    LET big_i = big_i + 1
+WEND
+PRINT big_counter
+
+REM Section 15: Final complex math
+LET final_a = a * a
+LET final_b = b * b * b
+LET final_c = final_a + final_b
+LET final_d = final_c / (a + 1)
+LET final_e = final_d - a + b
+PRINT final_e
+
+REM Section 16: Extra loop test
+LET z = 1
+LET zsum = 0
+WHILE z <= 10
+    LET zsum = zsum + z
+    LET z = z + 2
+WEND
+PRINT zsum
+
+END

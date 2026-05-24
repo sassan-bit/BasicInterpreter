@@ -1,0 +1,1515 @@
+Семантических ошибок не обнаружено
+
+			Тетрады
+  Номер        Операция         Арг1       Арг2         Результат
+     0                  LOAD           a                   t0
+     1                  LOAD           b                   t1
+     2                   ADD          t0        t1         t2
+     3                  LOAD           a                   t0
+     4                  LOAD           b                   t1
+     5                   SUB          t0        t1         t2
+     6                  LOAD           a                   t0
+     7                  LOAD           b                   t1
+     8                   MUL          t0        t1         t2
+     9                  LOAD           a                   t0
+    10                  LOAD           b                   t1
+    11                   DIV          t0        t1         t2
+    12                  LOAD           a                   t0
+    13                   NEG          t0                   t1
+    14                  LOAD         sum                   t0
+    15                  LOAD         diff                   t0
+    16                  LOAD         prod                   t0
+    17                  LOAD         quot                   t0
+    18                  LOAD         neg                   t0
+    19                  LOAD           a                   t0
+    20                  LOAD           b                   t1
+    21                 LOADI           3                   t2
+    22                   MUL          t1        t2         t3
+    23                   ADD          t0        t3         t4
+    24                  LOAD           a                   t0
+    25                  LOAD           b                   t1
+    26                   ADD          t0        t1         t2
+    27                 LOADI           1                   t3
+    28                   MUL          t2        t3         t4
+    29                  LOAD           a                   t0
+    30                  LOAD           b                   t1
+    31                   SUB          t0        t1         t2
+    32                 LOADI           1                   t3
+    33                   SUB          t2        t3         t4
+    34                  LOAD           a                   t0
+    35                  LOAD           b                   t1
+    36                   DIV          t0        t1         t2
+    37                 LOADI           2                   t3
+    38                   MUL          t2        t3         t4
+    39                  LOAD         expr1                   t0
+    40                  LOAD         expr2                   t0
+    41                  LOAD         expr3                   t0
+    42                  LOAD         expr4                   t0
+    43                 LOADI           1                   t0
+    44                  LOAD           i                   t0
+    45                 LOADI           3                   t1
+    46                    LE          t0        t1         t2
+    47                  LOAD           i                   t0
+    48                  LOAD           i                   t0
+    49                 LOADI           1                   t1
+    50                   ADD          t0        t1         t2
+    51                  LOAD           i                   t3
+    52                 LOADI           3                   t4
+    53                    LE          t3        t4         t5
+    54                  LOAD           i                   t0
+    55                  LOAD           i                   t0
+    56                 LOADI           1                   t1
+    57                   ADD          t0        t1         t2
+    58                  LOAD           i                   t6
+    59                 LOADI           3                   t7
+    60                    LE          t6        t7         t8
+    61                  LOAD           i                   t0
+    62                  LOAD           i                   t0
+    63                 LOADI           1                   t1
+    64                   ADD          t0        t1         t2
+    65                  LOAD           i                   t9
+    66                 LOADI           3                   t10
+    67                    LE          t9       t10         t11
+    68                 LOADI           5                   t0
+    69                  LOAD           x                   t0
+    70                 LOADI           0                   t1
+    71                    GT          t0        t1         t2
+    72                  LOAD           x                   t0
+    73                  LOAD           x                   t0
+    74                 LOADI           1                   t1
+    75                   SUB          t0        t1         t2
+    76                  LOAD           x                   t3
+    77                 LOADI           0                   t4
+    78                    GT          t3        t4         t5
+    79                  LOAD           x                   t0
+    80                  LOAD           x                   t0
+    81                 LOADI           1                   t1
+    82                   SUB          t0        t1         t2
+    83                  LOAD           x                   t6
+    84                 LOADI           0                   t7
+    85                    GT          t6        t7         t8
+    86                  LOAD           x                   t0
+    87                  LOAD           x                   t0
+    88                 LOADI           1                   t1
+    89                   SUB          t0        t1         t2
+    90                  LOAD           x                   t9
+    91                 LOADI           0                   t10
+    92                    GT          t9       t10         t11
+    93                  LOAD           x                   t0
+    94                  LOAD           x                   t0
+    95                 LOADI           1                   t1
+    96                   SUB          t0        t1         t2
+    97                  LOAD           x                   t12
+    98                 LOADI           0                   t13
+    99                    GT         t12       t13         t14
+   100                  LOAD           x                   t0
+   101                  LOAD           x                   t0
+   102                 LOADI           1                   t1
+   103                   SUB          t0        t1         t2
+   104                  LOAD           x                   t15
+   105                 LOADI           0                   t16
+   106                    GT         t15       t16         t17
+   107                  LOAD           a                   t0
+   108                 LOADI           0                   t0
+   109                  LOAD           i                   t0
+   110                  LOAD           b                   t1
+   111                    LE          t0        t1         t2
+   112                  LOAD         sum_range                   t0
+   113                  LOAD           a                   t0
+   114                  LOAD           b                   t1
+   115                   ADD          t0        t1         t2
+   116                  LOAD           a                   t3
+   117                  LOAD           b                   t4
+   118                   SUB          t3        t4         t5
+   119                   MUL          t2        t5         t6
+   120                  LOAD           a                   t7
+   121                  LOAD           b                   t8
+   122                   MUL          t7        t8         t9
+   123                   ADD          t6        t9         t10
+   124                  LOAD         complex                   t0
+   125                 LOADI           2                   t1
+   126                   DIV          t0        t1         t2
+   127                  LOAD         complex                   t0
+   128                  LOAD           a                   t0
+   129                  LOAD           b                   t1
+   130                    GT          t0        t1         t2
+   131                  LOAD           a                   t0
+   132                  LOAD           b                   t0
+   133                  LOAD           a                   t1
+   134                    GT          t0        t1         t2
+   135                  LOAD           a                   t0
+   136                  LOAD           b                   t1
+   137                    LE          t0        t1         t2
+   138                 LOADI           1                   t0
+   139                 LOADI           1                   t0
+   140                  LOAD           k                   t0
+   141                  LOAD           n                   t1
+   142                    LE          t0        t1         t2
+   143                  LOAD         factorial                   t0
+   144                  LOAD           k                   t1
+   145                   MUL          t0        t1         t2
+   146                  LOAD           k                   t0
+   147                 LOADI           1                   t1
+   148                   ADD          t0        t1         t2
+   149                  LOAD           k                   t3
+   150                  LOAD           n                   t4
+   151                    LE          t3        t4         t5
+   152                  LOAD         factorial                   t0
+   153                  LOAD           k                   t1
+   154                   MUL          t0        t1         t2
+   155                  LOAD           k                   t0
+   156                 LOADI           1                   t1
+   157                   ADD          t0        t1         t2
+   158                  LOAD           k                   t6
+   159                  LOAD           n                   t7
+   160                    LE          t6        t7         t8
+   161                  LOAD         factorial                   t0
+   162                  LOAD           k                   t1
+   163                   MUL          t0        t1         t2
+   164                  LOAD           k                   t0
+   165                 LOADI           1                   t1
+   166                   ADD          t0        t1         t2
+   167                  LOAD           k                   t9
+   168                  LOAD           n                   t10
+   169                    LE          t9       t10         t11
+   170                  LOAD         factorial                   t0
+   171                  LOAD           k                   t1
+   172                   MUL          t0        t1         t2
+   173                  LOAD           k                   t0
+   174                 LOADI           1                   t1
+   175                   ADD          t0        t1         t2
+   176                  LOAD           k                   t12
+   177                  LOAD           n                   t13
+   178                    LE         t12       t13         t14
+   179                  LOAD         factorial                   t0
+   180                  LOAD           k                   t1
+   181                   MUL          t0        t1         t2
+   182                  LOAD           k                   t0
+   183                 LOADI           1                   t1
+   184                   ADD          t0        t1         t2
+   185                  LOAD           k                   t15
+   186                  LOAD           n                   t16
+   187                    LE         t15       t16         t17
+   188                  LOAD         factorial                   t0
+   189                 LOADI           0                   t0
+   190                 LOADI           1                   t0
+   191                 LOADI           1                   t0
+   192                  LOAD         fib_i                   t0
+   193                  LOAD         fib_n                   t1
+   194                    LE          t0        t1         t2
+   195                  LOAD         fib_a                   t0
+   196                  LOAD         fib_b                   t1
+   197                   ADD          t0        t1         t2
+   198                  LOAD         fib_b                   t0
+   199                  LOAD         fib_temp                   t0
+   200                  LOAD         fib_i                   t0
+   201                 LOADI           1                   t1
+   202                   ADD          t0        t1         t2
+   203                  LOAD         fib_i                   t3
+   204                  LOAD         fib_n                   t4
+   205                    LE          t3        t4         t5
+   206                  LOAD         fib_a                   t0
+   207                  LOAD         fib_b                   t1
+   208                   ADD          t0        t1         t2
+   209                  LOAD         fib_b                   t0
+   210                  LOAD         fib_temp                   t0
+   211                  LOAD         fib_i                   t0
+   212                 LOADI           1                   t1
+   213                   ADD          t0        t1         t2
+   214                  LOAD         fib_i                   t6
+   215                  LOAD         fib_n                   t7
+   216                    LE          t6        t7         t8
+   217                  LOAD         fib_a                   t0
+   218                  LOAD         fib_b                   t1
+   219                   ADD          t0        t1         t2
+   220                  LOAD         fib_b                   t0
+   221                  LOAD         fib_temp                   t0
+   222                  LOAD         fib_i                   t0
+   223                 LOADI           1                   t1
+   224                   ADD          t0        t1         t2
+   225                  LOAD         fib_i                   t9
+   226                  LOAD         fib_n                   t10
+   227                    LE          t9       t10         t11
+   228                  LOAD         fib_a                   t0
+   229                  LOAD         fib_b                   t1
+   230                   ADD          t0        t1         t2
+   231                  LOAD         fib_b                   t0
+   232                  LOAD         fib_temp                   t0
+   233                  LOAD         fib_i                   t0
+   234                 LOADI           1                   t1
+   235                   ADD          t0        t1         t2
+   236                  LOAD         fib_i                   t12
+   237                  LOAD         fib_n                   t13
+   238                    LE         t12       t13         t14
+   239                  LOAD         fib_a                   t0
+   240                  LOAD         fib_b                   t1
+   241                   ADD          t0        t1         t2
+   242                  LOAD         fib_b                   t0
+   243                  LOAD         fib_temp                   t0
+   244                  LOAD         fib_i                   t0
+   245                 LOADI           1                   t1
+   246                   ADD          t0        t1         t2
+   247                  LOAD         fib_i                   t15
+   248                  LOAD         fib_n                   t16
+   249                    LE         t15       t16         t17
+   250                  LOAD         fib_a                   t0
+   251                  LOAD         fib_b                   t1
+   252                   ADD          t0        t1         t2
+   253                  LOAD         fib_b                   t0
+   254                  LOAD         fib_temp                   t0
+   255                  LOAD         fib_i                   t0
+   256                 LOADI           1                   t1
+   257                   ADD          t0        t1         t2
+   258                  LOAD         fib_i                   t18
+   259                  LOAD         fib_n                   t19
+   260                    LE         t18       t19         t20
+   261                  LOAD         fib_a                   t0
+   262                  LOAD         fib_b                   t1
+   263                   ADD          t0        t1         t2
+   264                  LOAD         fib_b                   t0
+   265                  LOAD         fib_temp                   t0
+   266                  LOAD         fib_i                   t0
+   267                 LOADI           1                   t1
+   268                   ADD          t0        t1         t2
+   269                  LOAD         fib_i                   t21
+   270                  LOAD         fib_n                   t22
+   271                    LE         t21       t22         t23
+   272                  LOAD         fib_a                   t0
+   273                  LOAD         fib_b                   t1
+   274                   ADD          t0        t1         t2
+   275                  LOAD         fib_b                   t0
+   276                  LOAD         fib_temp                   t0
+   277                  LOAD         fib_i                   t0
+   278                 LOADI           1                   t1
+   279                   ADD          t0        t1         t2
+   280                  LOAD         fib_i                   t24
+   281                  LOAD         fib_n                   t25
+   282                    LE         t24       t25         t26
+   283                  LOAD         fib_a                   t0
+   284                  LOAD         fib_b                   t1
+   285                   ADD          t0        t1         t2
+   286                  LOAD         fib_b                   t0
+   287                  LOAD         fib_temp                   t0
+   288                  LOAD         fib_i                   t0
+   289                 LOADI           1                   t1
+   290                   ADD          t0        t1         t2
+   291                  LOAD         fib_i                   t27
+   292                  LOAD         fib_n                   t28
+   293                    LE         t27       t28         t29
+   294                  LOAD         fib_a                   t0
+   295                  LOAD         fib_b                   t1
+   296                   ADD          t0        t1         t2
+   297                  LOAD         fib_b                   t0
+   298                  LOAD         fib_temp                   t0
+   299                  LOAD         fib_i                   t0
+   300                 LOADI           1                   t1
+   301                   ADD          t0        t1         t2
+   302                  LOAD         fib_i                   t30
+   303                  LOAD         fib_n                   t31
+   304                    LE         t30       t31         t32
+   305                  LOAD         fib_a                   t0
+   306                  LOAD           a                   t0
+   307                   NEG          t0                   t1
+   308                   NEG          t1                   t2
+   309                  LOAD           a                   t0
+   310                   NEG          t0                   t1
+   311                  LOAD           b                   t2
+   312                   ADD          t1        t2         t3
+   313                  LOAD           a                   t0
+   314                  LOAD           b                   t1
+   315                   ADD          t0        t1         t2
+   316                   NEG          t2                   t3
+   317                  LOAD           a                   t0
+   318                   NEG          t0                   t1
+   319                  LOAD           b                   t2
+   320                   NEG          t2                   t3
+   321                   MUL          t1        t3         t4
+   322                  LOAD         unary1                   t0
+   323                  LOAD         unary2                   t0
+   324                  LOAD         unary3                   t0
+   325                  LOAD         unary4                   t0
+   326                 LOADI          10                   t0
+   327                  LOAD         counter                   t0
+   328                 LOADI           0                   t1
+   329                    GT          t0        t1         t2
+   330                  LOAD         counter                   t0
+   331                 LOADI           1                   t1
+   332                   SUB          t0        t1         t2
+   333                  LOAD         counter                   t0
+   334                 LOADI           5                   t1
+   335                    EQ          t0        t1         t2
+   336                  LOAD         counter                   t3
+   337                 LOADI           0                   t4
+   338                    GT          t3        t4         t5
+   339                  LOAD         counter                   t0
+   340                 LOADI           1                   t1
+   341                   SUB          t0        t1         t2
+   342                  LOAD         counter                   t0
+   343                 LOADI           5                   t1
+   344                    EQ          t0        t1         t2
+   345                  LOAD         counter                   t6
+   346                 LOADI           0                   t7
+   347                    GT          t6        t7         t8
+   348                  LOAD         counter                   t0
+   349                 LOADI           1                   t1
+   350                   SUB          t0        t1         t2
+   351                  LOAD         counter                   t0
+   352                 LOADI           5                   t1
+   353                    EQ          t0        t1         t2
+   354                  LOAD         counter                   t9
+   355                 LOADI           0                   t10
+   356                    GT          t9       t10         t11
+   357                  LOAD         counter                   t0
+   358                 LOADI           1                   t1
+   359                   SUB          t0        t1         t2
+   360                  LOAD         counter                   t0
+   361                 LOADI           5                   t1
+   362                    EQ          t0        t1         t2
+   363                  LOAD         counter                   t12
+   364                 LOADI           0                   t13
+   365                    GT         t12       t13         t14
+   366                  LOAD         counter                   t0
+   367                 LOADI           1                   t1
+   368                   SUB          t0        t1         t2
+   369                  LOAD         counter                   t0
+   370                 LOADI           5                   t1
+   371                    EQ          t0        t1         t2
+   372                  LOAD         counter                   t0
+   373                  LOAD         counter                   t15
+   374                 LOADI           0                   t16
+   375                    GT         t15       t16         t17
+   376                  LOAD         counter                   t0
+   377                 LOADI           1                   t1
+   378                   SUB          t0        t1         t2
+   379                  LOAD         counter                   t0
+   380                 LOADI           5                   t1
+   381                    EQ          t0        t1         t2
+   382                  LOAD         counter                   t18
+   383                 LOADI           0                   t19
+   384                    GT         t18       t19         t20
+   385                  LOAD         counter                   t0
+   386                 LOADI           1                   t1
+   387                   SUB          t0        t1         t2
+   388                  LOAD         counter                   t0
+   389                 LOADI           5                   t1
+   390                    EQ          t0        t1         t2
+   391                  LOAD         counter                   t21
+   392                 LOADI           0                   t22
+   393                    GT         t21       t22         t23
+   394                  LOAD         counter                   t0
+   395                 LOADI           1                   t1
+   396                   SUB          t0        t1         t2
+   397                  LOAD         counter                   t0
+   398                 LOADI           5                   t1
+   399                    EQ          t0        t1         t2
+   400                  LOAD         counter                   t24
+   401                 LOADI           0                   t25
+   402                    GT         t24       t25         t26
+   403                  LOAD         counter                   t0
+   404                 LOADI           1                   t1
+   405                   SUB          t0        t1         t2
+   406                  LOAD         counter                   t0
+   407                 LOADI           5                   t1
+   408                    EQ          t0        t1         t2
+   409                  LOAD         counter                   t27
+   410                 LOADI           0                   t28
+   411                    GT         t27       t28         t29
+   412                  LOAD         counter                   t0
+   413                 LOADI           1                   t1
+   414                   SUB          t0        t1         t2
+   415                  LOAD         counter                   t0
+   416                 LOADI           5                   t1
+   417                    EQ          t0        t1         t2
+   418                  LOAD         counter                   t30
+   419                 LOADI           0                   t31
+   420                    GT         t30       t31         t32
+   421                  LOAD         counter                   t0
+   422                 LOADI           0                   t0
+   423                 LOADI           1                   t0
+   424                  LOAD           j                   t0
+   425                  LOAD         n_sq                   t1
+   426                    LE          t0        t1         t2
+   427                  LOAD           j                   t0
+   428                  LOAD           j                   t1
+   429                   MUL          t0        t1         t2
+   430                  LOAD         sum_sq                   t0
+   431                  LOAD         sq_temp                   t1
+   432                   ADD          t0        t1         t2
+   433                  LOAD           j                   t0
+   434                 LOADI           1                   t1
+   435                   ADD          t0        t1         t2
+   436                  LOAD           j                   t3
+   437                  LOAD         n_sq                   t4
+   438                    LE          t3        t4         t5
+   439                  LOAD           j                   t0
+   440                  LOAD           j                   t1
+   441                   MUL          t0        t1         t2
+   442                  LOAD         sum_sq                   t0
+   443                  LOAD         sq_temp                   t1
+   444                   ADD          t0        t1         t2
+   445                  LOAD           j                   t0
+   446                 LOADI           1                   t1
+   447                   ADD          t0        t1         t2
+   448                  LOAD           j                   t6
+   449                  LOAD         n_sq                   t7
+   450                    LE          t6        t7         t8
+   451                  LOAD           j                   t0
+   452                  LOAD           j                   t1
+   453                   MUL          t0        t1         t2
+   454                  LOAD         sum_sq                   t0
+   455                  LOAD         sq_temp                   t1
+   456                   ADD          t0        t1         t2
+   457                  LOAD           j                   t0
+   458                 LOADI           1                   t1
+   459                   ADD          t0        t1         t2
+   460                  LOAD           j                   t9
+   461                  LOAD         n_sq                   t10
+   462                    LE          t9       t10         t11
+   463                  LOAD           j                   t0
+   464                  LOAD           j                   t1
+   465                   MUL          t0        t1         t2
+   466                  LOAD         sum_sq                   t0
+   467                  LOAD         sq_temp                   t1
+   468                   ADD          t0        t1         t2
+   469                  LOAD           j                   t0
+   470                 LOADI           1                   t1
+   471                   ADD          t0        t1         t2
+   472                  LOAD           j                   t12
+   473                  LOAD         n_sq                   t13
+   474                    LE         t12       t13         t14
+   475                  LOAD         sum_sq                   t0
+   476                 LOADI           0                   t0
+   477                 LOADI           1                   t0
+   478                  LOAD           p                   t0
+   479                  LOAD           m                   t1
+   480                    LE          t0        t1         t2
+   481                  LOAD           p                   t0
+   482                  LOAD           p                   t1
+   483                   MUL          t0        t1         t2
+   484                  LOAD           p                   t3
+   485                   MUL          t2        t3         t4
+   486                  LOAD         diff_cube                   t0
+   487                  LOAD         cube                   t1
+   488                   ADD          t0        t1         t2
+   489                  LOAD           p                   t0
+   490                 LOADI           1                   t1
+   491                   ADD          t0        t1         t2
+   492                  LOAD           p                   t3
+   493                  LOAD           m                   t4
+   494                    LE          t3        t4         t5
+   495                  LOAD           p                   t0
+   496                  LOAD           p                   t1
+   497                   MUL          t0        t1         t2
+   498                  LOAD           p                   t3
+   499                   MUL          t2        t3         t4
+   500                  LOAD         diff_cube                   t0
+   501                  LOAD         cube                   t1
+   502                   ADD          t0        t1         t2
+   503                  LOAD           p                   t0
+   504                 LOADI           1                   t1
+   505                   ADD          t0        t1         t2
+   506                  LOAD           p                   t6
+   507                  LOAD           m                   t7
+   508                    LE          t6        t7         t8
+   509                  LOAD           p                   t0
+   510                  LOAD           p                   t1
+   511                   MUL          t0        t1         t2
+   512                  LOAD           p                   t3
+   513                   MUL          t2        t3         t4
+   514                  LOAD         diff_cube                   t0
+   515                  LOAD         cube                   t1
+   516                   ADD          t0        t1         t2
+   517                  LOAD           p                   t0
+   518                 LOADI           1                   t1
+   519                   ADD          t0        t1         t2
+   520                  LOAD           p                   t9
+   521                  LOAD           m                   t10
+   522                    LE          t9       t10         t11
+   523                  LOAD         diff_cube                   t0
+   524                  LOAD           a                   t0
+   525                  LOAD           b                   t1
+   526                   DIV          t0        t1         t2
+   527                  LOAD         div_test                   t0
+   528                  LOAD           b                   t1
+   529                   MUL          t0        t1         t2
+   530                  LOAD         div_test                   t0
+   531                  LOAD         check                   t0
+   532                 LOADI           0                   t0
+   533                 LOADI           0                   t0
+   534                  LOAD         big_i                   t0
+   535                 LOADI         100                   t1
+   536                    LT          t0        t1         t2
+   537                  LOAD         big_counter                   t0
+   538                 LOADI           1                   t1
+   539                   ADD          t0        t1         t2
+   540                  LOAD         big_i                   t0
+   541                 LOADI           1                   t1
+   542                   ADD          t0        t1         t2
+   543                  LOAD         big_i                   t3
+   544                 LOADI         100                   t4
+   545                    LT          t3        t4         t5
+   546                  LOAD         big_counter                   t0
+   547                 LOADI           1                   t1
+   548                   ADD          t0        t1         t2
+   549                  LOAD         big_i                   t0
+   550                 LOADI           1                   t1
+   551                   ADD          t0        t1         t2
+   552                  LOAD         big_i                   t6
+   553                 LOADI         100                   t7
+   554                    LT          t6        t7         t8
+   555                  LOAD         big_counter                   t0
+   556                 LOADI           1                   t1
+   557                   ADD          t0        t1         t2
+   558                  LOAD         big_i                   t0
+   559                 LOADI           1                   t1
+   560                   ADD          t0        t1         t2
+   561                  LOAD         big_i                   t9
+   562                 LOADI         100                   t10
+   563                    LT          t9       t10         t11
+   564                  LOAD         big_counter                   t0
+   565                 LOADI           1                   t1
+   566                   ADD          t0        t1         t2
+   567                  LOAD         big_i                   t0
+   568                 LOADI           1                   t1
+   569                   ADD          t0        t1         t2
+   570                  LOAD         big_i                   t12
+   571                 LOADI         100                   t13
+   572                    LT         t12       t13         t14
+   573                  LOAD         big_counter                   t0
+   574                 LOADI           1                   t1
+   575                   ADD          t0        t1         t2
+   576                  LOAD         big_i                   t0
+   577                 LOADI           1                   t1
+   578                   ADD          t0        t1         t2
+   579                  LOAD         big_i                   t15
+   580                 LOADI         100                   t16
+   581                    LT         t15       t16         t17
+   582                  LOAD         big_counter                   t0
+   583                 LOADI           1                   t1
+   584                   ADD          t0        t1         t2
+   585                  LOAD         big_i                   t0
+   586                 LOADI           1                   t1
+   587                   ADD          t0        t1         t2
+   588                  LOAD         big_i                   t18
+   589                 LOADI         100                   t19
+   590                    LT         t18       t19         t20
+   591                  LOAD         big_counter                   t0
+   592                 LOADI           1                   t1
+   593                   ADD          t0        t1         t2
+   594                  LOAD         big_i                   t0
+   595                 LOADI           1                   t1
+   596                   ADD          t0        t1         t2
+   597                  LOAD         big_i                   t21
+   598                 LOADI         100                   t22
+   599                    LT         t21       t22         t23
+   600                  LOAD         big_counter                   t0
+   601                 LOADI           1                   t1
+   602                   ADD          t0        t1         t2
+   603                  LOAD         big_i                   t0
+   604                 LOADI           1                   t1
+   605                   ADD          t0        t1         t2
+   606                  LOAD         big_i                   t24
+   607                 LOADI         100                   t25
+   608                    LT         t24       t25         t26
+   609                  LOAD         big_counter                   t0
+   610                 LOADI           1                   t1
+   611                   ADD          t0        t1         t2
+   612                  LOAD         big_i                   t0
+   613                 LOADI           1                   t1
+   614                   ADD          t0        t1         t2
+   615                  LOAD         big_i                   t27
+   616                 LOADI         100                   t28
+   617                    LT         t27       t28         t29
+   618                  LOAD         big_counter                   t0
+   619                 LOADI           1                   t1
+   620                   ADD          t0        t1         t2
+   621                  LOAD         big_i                   t0
+   622                 LOADI           1                   t1
+   623                   ADD          t0        t1         t2
+   624                  LOAD         big_i                   t30
+   625                 LOADI         100                   t31
+   626                    LT         t30       t31         t32
+   627                  LOAD         big_counter                   t0
+   628                 LOADI           1                   t1
+   629                   ADD          t0        t1         t2
+   630                  LOAD         big_i                   t0
+   631                 LOADI           1                   t1
+   632                   ADD          t0        t1         t2
+   633                  LOAD         big_i                   t33
+   634                 LOADI         100                   t34
+   635                    LT         t33       t34         t35
+   636                  LOAD         big_counter                   t0
+   637                 LOADI           1                   t1
+   638                   ADD          t0        t1         t2
+   639                  LOAD         big_i                   t0
+   640                 LOADI           1                   t1
+   641                   ADD          t0        t1         t2
+   642                  LOAD         big_i                   t36
+   643                 LOADI         100                   t37
+   644                    LT         t36       t37         t38
+   645                  LOAD         big_counter                   t0
+   646                 LOADI           1                   t1
+   647                   ADD          t0        t1         t2
+   648                  LOAD         big_i                   t0
+   649                 LOADI           1                   t1
+   650                   ADD          t0        t1         t2
+   651                  LOAD         big_i                   t39
+   652                 LOADI         100                   t40
+   653                    LT         t39       t40         t41
+   654                  LOAD         big_counter                   t0
+   655                 LOADI           1                   t1
+   656                   ADD          t0        t1         t2
+   657                  LOAD         big_i                   t0
+   658                 LOADI           1                   t1
+   659                   ADD          t0        t1         t2
+   660                  LOAD         big_i                   t42
+   661                 LOADI         100                   t43
+   662                    LT         t42       t43         t44
+   663                  LOAD         big_counter                   t0
+   664                 LOADI           1                   t1
+   665                   ADD          t0        t1         t2
+   666                  LOAD         big_i                   t0
+   667                 LOADI           1                   t1
+   668                   ADD          t0        t1         t2
+   669                  LOAD         big_i                   t45
+   670                 LOADI         100                   t46
+   671                    LT         t45       t46         t47
+   672                  LOAD         big_counter                   t0
+   673                 LOADI           1                   t1
+   674                   ADD          t0        t1         t2
+   675                  LOAD         big_i                   t0
+   676                 LOADI           1                   t1
+   677                   ADD          t0        t1         t2
+   678                  LOAD         big_i                   t48
+   679                 LOADI         100                   t49
+   680                    LT         t48       t49         t50
+   681                  LOAD         big_counter                   t0
+   682                 LOADI           1                   t1
+   683                   ADD          t0        t1         t2
+   684                  LOAD         big_i                   t0
+   685                 LOADI           1                   t1
+   686                   ADD          t0        t1         t2
+   687                  LOAD         big_i                   t51
+   688                 LOADI         100                   t52
+   689                    LT         t51       t52         t53
+   690                  LOAD         big_counter                   t0
+   691                 LOADI           1                   t1
+   692                   ADD          t0        t1         t2
+   693                  LOAD         big_i                   t0
+   694                 LOADI           1                   t1
+   695                   ADD          t0        t1         t2
+   696                  LOAD         big_i                   t54
+   697                 LOADI         100                   t55
+   698                    LT         t54       t55         t56
+   699                  LOAD         big_counter                   t0
+   700                 LOADI           1                   t1
+   701                   ADD          t0        t1         t2
+   702                  LOAD         big_i                   t0
+   703                 LOADI           1                   t1
+   704                   ADD          t0        t1         t2
+   705                  LOAD         big_i                   t57
+   706                 LOADI         100                   t58
+   707                    LT         t57       t58         t59
+   708                  LOAD         big_counter                   t0
+   709                 LOADI           1                   t1
+   710                   ADD          t0        t1         t2
+   711                  LOAD         big_i                   t0
+   712                 LOADI           1                   t1
+   713                   ADD          t0        t1         t2
+   714                  LOAD         big_i                   t60
+   715                 LOADI         100                   t61
+   716                    LT         t60       t61         t62
+   717                  LOAD         big_counter                   t0
+   718                 LOADI           1                   t1
+   719                   ADD          t0        t1         t2
+   720                  LOAD         big_i                   t0
+   721                 LOADI           1                   t1
+   722                   ADD          t0        t1         t2
+   723                  LOAD         big_i                   t63
+   724                 LOADI         100                   t64
+   725                    LT         t63       t64         t65
+   726                  LOAD         big_counter                   t0
+   727                 LOADI           1                   t1
+   728                   ADD          t0        t1         t2
+   729                  LOAD         big_i                   t0
+   730                 LOADI           1                   t1
+   731                   ADD          t0        t1         t2
+   732                  LOAD         big_i                   t66
+   733                 LOADI         100                   t67
+   734                    LT         t66       t67         t68
+   735                  LOAD         big_counter                   t0
+   736                 LOADI           1                   t1
+   737                   ADD          t0        t1         t2
+   738                  LOAD         big_i                   t0
+   739                 LOADI           1                   t1
+   740                   ADD          t0        t1         t2
+   741                  LOAD         big_i                   t69
+   742                 LOADI         100                   t70
+   743                    LT         t69       t70         t71
+   744                  LOAD         big_counter                   t0
+   745                 LOADI           1                   t1
+   746                   ADD          t0        t1         t2
+   747                  LOAD         big_i                   t0
+   748                 LOADI           1                   t1
+   749                   ADD          t0        t1         t2
+   750                  LOAD         big_i                   t72
+   751                 LOADI         100                   t73
+   752                    LT         t72       t73         t74
+   753                  LOAD         big_counter                   t0
+   754                 LOADI           1                   t1
+   755                   ADD          t0        t1         t2
+   756                  LOAD         big_i                   t0
+   757                 LOADI           1                   t1
+   758                   ADD          t0        t1         t2
+   759                  LOAD         big_i                   t75
+   760                 LOADI         100                   t76
+   761                    LT         t75       t76         t77
+   762                  LOAD         big_counter                   t0
+   763                 LOADI           1                   t1
+   764                   ADD          t0        t1         t2
+   765                  LOAD         big_i                   t0
+   766                 LOADI           1                   t1
+   767                   ADD          t0        t1         t2
+   768                  LOAD         big_i                   t78
+   769                 LOADI         100                   t79
+   770                    LT         t78       t79         t80
+   771                  LOAD         big_counter                   t0
+   772                 LOADI           1                   t1
+   773                   ADD          t0        t1         t2
+   774                  LOAD         big_i                   t0
+   775                 LOADI           1                   t1
+   776                   ADD          t0        t1         t2
+   777                  LOAD         big_i                   t81
+   778                 LOADI         100                   t82
+   779                    LT         t81       t82         t83
+   780                  LOAD         big_counter                   t0
+   781                 LOADI           1                   t1
+   782                   ADD          t0        t1         t2
+   783                  LOAD         big_i                   t0
+   784                 LOADI           1                   t1
+   785                   ADD          t0        t1         t2
+   786                  LOAD         big_i                   t84
+   787                 LOADI         100                   t85
+   788                    LT         t84       t85         t86
+   789                  LOAD         big_counter                   t0
+   790                 LOADI           1                   t1
+   791                   ADD          t0        t1         t2
+   792                  LOAD         big_i                   t0
+   793                 LOADI           1                   t1
+   794                   ADD          t0        t1         t2
+   795                  LOAD         big_i                   t87
+   796                 LOADI         100                   t88
+   797                    LT         t87       t88         t89
+   798                  LOAD         big_counter                   t0
+   799                 LOADI           1                   t1
+   800                   ADD          t0        t1         t2
+   801                  LOAD         big_i                   t0
+   802                 LOADI           1                   t1
+   803                   ADD          t0        t1         t2
+   804                  LOAD         big_i                   t90
+   805                 LOADI         100                   t91
+   806                    LT         t90       t91         t92
+   807                  LOAD         big_counter                   t0
+   808                 LOADI           1                   t1
+   809                   ADD          t0        t1         t2
+   810                  LOAD         big_i                   t0
+   811                 LOADI           1                   t1
+   812                   ADD          t0        t1         t2
+   813                  LOAD         big_i                   t93
+   814                 LOADI         100                   t94
+   815                    LT         t93       t94         t95
+   816                  LOAD         big_counter                   t0
+   817                 LOADI           1                   t1
+   818                   ADD          t0        t1         t2
+   819                  LOAD         big_i                   t0
+   820                 LOADI           1                   t1
+   821                   ADD          t0        t1         t2
+   822                  LOAD         big_i                   t96
+   823                 LOADI         100                   t97
+   824                    LT         t96       t97         t98
+   825                  LOAD         big_counter                   t0
+   826                 LOADI           1                   t1
+   827                   ADD          t0        t1         t2
+   828                  LOAD         big_i                   t0
+   829                 LOADI           1                   t1
+   830                   ADD          t0        t1         t2
+   831                  LOAD         big_i                   t99
+   832                 LOADI         100                   t100
+   833                    LT         t99       t100         t101
+   834                  LOAD         big_counter                   t0
+   835                 LOADI           1                   t1
+   836                   ADD          t0        t1         t2
+   837                  LOAD         big_i                   t0
+   838                 LOADI           1                   t1
+   839                   ADD          t0        t1         t2
+   840                  LOAD         big_i                   t102
+   841                 LOADI         100                   t103
+   842                    LT         t102       t103         t104
+   843                  LOAD         big_counter                   t0
+   844                 LOADI           1                   t1
+   845                   ADD          t0        t1         t2
+   846                  LOAD         big_i                   t0
+   847                 LOADI           1                   t1
+   848                   ADD          t0        t1         t2
+   849                  LOAD         big_i                   t105
+   850                 LOADI         100                   t106
+   851                    LT         t105       t106         t107
+   852                  LOAD         big_counter                   t0
+   853                 LOADI           1                   t1
+   854                   ADD          t0        t1         t2
+   855                  LOAD         big_i                   t0
+   856                 LOADI           1                   t1
+   857                   ADD          t0        t1         t2
+   858                  LOAD         big_i                   t108
+   859                 LOADI         100                   t109
+   860                    LT         t108       t109         t110
+   861                  LOAD         big_counter                   t0
+   862                 LOADI           1                   t1
+   863                   ADD          t0        t1         t2
+   864                  LOAD         big_i                   t0
+   865                 LOADI           1                   t1
+   866                   ADD          t0        t1         t2
+   867                  LOAD         big_i                   t111
+   868                 LOADI         100                   t112
+   869                    LT         t111       t112         t113
+   870                  LOAD         big_counter                   t0
+   871                 LOADI           1                   t1
+   872                   ADD          t0        t1         t2
+   873                  LOAD         big_i                   t0
+   874                 LOADI           1                   t1
+   875                   ADD          t0        t1         t2
+   876                  LOAD         big_i                   t114
+   877                 LOADI         100                   t115
+   878                    LT         t114       t115         t116
+   879                  LOAD         big_counter                   t0
+   880                 LOADI           1                   t1
+   881                   ADD          t0        t1         t2
+   882                  LOAD         big_i                   t0
+   883                 LOADI           1                   t1
+   884                   ADD          t0        t1         t2
+   885                  LOAD         big_i                   t117
+   886                 LOADI         100                   t118
+   887                    LT         t117       t118         t119
+   888                  LOAD         big_counter                   t0
+   889                 LOADI           1                   t1
+   890                   ADD          t0        t1         t2
+   891                  LOAD         big_i                   t0
+   892                 LOADI           1                   t1
+   893                   ADD          t0        t1         t2
+   894                  LOAD         big_i                   t120
+   895                 LOADI         100                   t121
+   896                    LT         t120       t121         t122
+   897                  LOAD         big_counter                   t0
+   898                 LOADI           1                   t1
+   899                   ADD          t0        t1         t2
+   900                  LOAD         big_i                   t0
+   901                 LOADI           1                   t1
+   902                   ADD          t0        t1         t2
+   903                  LOAD         big_i                   t123
+   904                 LOADI         100                   t124
+   905                    LT         t123       t124         t125
+   906                  LOAD         big_counter                   t0
+   907                 LOADI           1                   t1
+   908                   ADD          t0        t1         t2
+   909                  LOAD         big_i                   t0
+   910                 LOADI           1                   t1
+   911                   ADD          t0        t1         t2
+   912                  LOAD         big_i                   t126
+   913                 LOADI         100                   t127
+   914                    LT         t126       t127         t128
+   915                  LOAD         big_counter                   t0
+   916                 LOADI           1                   t1
+   917                   ADD          t0        t1         t2
+   918                  LOAD         big_i                   t0
+   919                 LOADI           1                   t1
+   920                   ADD          t0        t1         t2
+   921                  LOAD         big_i                   t129
+   922                 LOADI         100                   t130
+   923                    LT         t129       t130         t131
+   924                  LOAD         big_counter                   t0
+   925                 LOADI           1                   t1
+   926                   ADD          t0        t1         t2
+   927                  LOAD         big_i                   t0
+   928                 LOADI           1                   t1
+   929                   ADD          t0        t1         t2
+   930                  LOAD         big_i                   t132
+   931                 LOADI         100                   t133
+   932                    LT         t132       t133         t134
+   933                  LOAD         big_counter                   t0
+   934                 LOADI           1                   t1
+   935                   ADD          t0        t1         t2
+   936                  LOAD         big_i                   t0
+   937                 LOADI           1                   t1
+   938                   ADD          t0        t1         t2
+   939                  LOAD         big_i                   t135
+   940                 LOADI         100                   t136
+   941                    LT         t135       t136         t137
+   942                  LOAD         big_counter                   t0
+   943                 LOADI           1                   t1
+   944                   ADD          t0        t1         t2
+   945                  LOAD         big_i                   t0
+   946                 LOADI           1                   t1
+   947                   ADD          t0        t1         t2
+   948                  LOAD         big_i                   t138
+   949                 LOADI         100                   t139
+   950                    LT         t138       t139         t140
+   951                  LOAD         big_counter                   t0
+   952                 LOADI           1                   t1
+   953                   ADD          t0        t1         t2
+   954                  LOAD         big_i                   t0
+   955                 LOADI           1                   t1
+   956                   ADD          t0        t1         t2
+   957                  LOAD         big_i                   t141
+   958                 LOADI         100                   t142
+   959                    LT         t141       t142         t143
+   960                  LOAD         big_counter                   t0
+   961                 LOADI           1                   t1
+   962                   ADD          t0        t1         t2
+   963                  LOAD         big_i                   t0
+   964                 LOADI           1                   t1
+   965                   ADD          t0        t1         t2
+   966                  LOAD         big_i                   t144
+   967                 LOADI         100                   t145
+   968                    LT         t144       t145         t146
+   969                  LOAD         big_counter                   t0
+   970                 LOADI           1                   t1
+   971                   ADD          t0        t1         t2
+   972                  LOAD         big_i                   t0
+   973                 LOADI           1                   t1
+   974                   ADD          t0        t1         t2
+   975                  LOAD         big_i                   t147
+   976                 LOADI         100                   t148
+   977                    LT         t147       t148         t149
+   978                  LOAD         big_counter                   t0
+   979                 LOADI           1                   t1
+   980                   ADD          t0        t1         t2
+   981                  LOAD         big_i                   t0
+   982                 LOADI           1                   t1
+   983                   ADD          t0        t1         t2
+   984                  LOAD         big_i                   t150
+   985                 LOADI         100                   t151
+   986                    LT         t150       t151         t152
+   987                  LOAD         big_counter                   t0
+   988                 LOADI           1                   t1
+   989                   ADD          t0        t1         t2
+   990                  LOAD         big_i                   t0
+   991                 LOADI           1                   t1
+   992                   ADD          t0        t1         t2
+   993                  LOAD         big_i                   t153
+   994                 LOADI         100                   t154
+   995                    LT         t153       t154         t155
+   996                  LOAD         big_counter                   t0
+   997                 LOADI           1                   t1
+   998                   ADD          t0        t1         t2
+   999                  LOAD         big_i                   t0
+  1000                 LOADI           1                   t1
+  1001                   ADD          t0        t1         t2
+  1002                  LOAD         big_i                   t156
+  1003                 LOADI         100                   t157
+  1004                    LT         t156       t157         t158
+  1005                  LOAD         big_counter                   t0
+  1006                 LOADI           1                   t1
+  1007                   ADD          t0        t1         t2
+  1008                  LOAD         big_i                   t0
+  1009                 LOADI           1                   t1
+  1010                   ADD          t0        t1         t2
+  1011                  LOAD         big_i                   t159
+  1012                 LOADI         100                   t160
+  1013                    LT         t159       t160         t161
+  1014                  LOAD         big_counter                   t0
+  1015                 LOADI           1                   t1
+  1016                   ADD          t0        t1         t2
+  1017                  LOAD         big_i                   t0
+  1018                 LOADI           1                   t1
+  1019                   ADD          t0        t1         t2
+  1020                  LOAD         big_i                   t162
+  1021                 LOADI         100                   t163
+  1022                    LT         t162       t163         t164
+  1023                  LOAD         big_counter                   t0
+  1024                 LOADI           1                   t1
+  1025                   ADD          t0        t1         t2
+  1026                  LOAD         big_i                   t0
+  1027                 LOADI           1                   t1
+  1028                   ADD          t0        t1         t2
+  1029                  LOAD         big_i                   t165
+  1030                 LOADI         100                   t166
+  1031                    LT         t165       t166         t167
+  1032                  LOAD         big_counter                   t0
+  1033                 LOADI           1                   t1
+  1034                   ADD          t0        t1         t2
+  1035                  LOAD         big_i                   t0
+  1036                 LOADI           1                   t1
+  1037                   ADD          t0        t1         t2
+  1038                  LOAD         big_i                   t168
+  1039                 LOADI         100                   t169
+  1040                    LT         t168       t169         t170
+  1041                  LOAD         big_counter                   t0
+  1042                 LOADI           1                   t1
+  1043                   ADD          t0        t1         t2
+  1044                  LOAD         big_i                   t0
+  1045                 LOADI           1                   t1
+  1046                   ADD          t0        t1         t2
+  1047                  LOAD         big_i                   t171
+  1048                 LOADI         100                   t172
+  1049                    LT         t171       t172         t173
+  1050                  LOAD         big_counter                   t0
+  1051                 LOADI           1                   t1
+  1052                   ADD          t0        t1         t2
+  1053                  LOAD         big_i                   t0
+  1054                 LOADI           1                   t1
+  1055                   ADD          t0        t1         t2
+  1056                  LOAD         big_i                   t174
+  1057                 LOADI         100                   t175
+  1058                    LT         t174       t175         t176
+  1059                  LOAD         big_counter                   t0
+  1060                 LOADI           1                   t1
+  1061                   ADD          t0        t1         t2
+  1062                  LOAD         big_i                   t0
+  1063                 LOADI           1                   t1
+  1064                   ADD          t0        t1         t2
+  1065                  LOAD         big_i                   t177
+  1066                 LOADI         100                   t178
+  1067                    LT         t177       t178         t179
+  1068                  LOAD         big_counter                   t0
+  1069                 LOADI           1                   t1
+  1070                   ADD          t0        t1         t2
+  1071                  LOAD         big_i                   t0
+  1072                 LOADI           1                   t1
+  1073                   ADD          t0        t1         t2
+  1074                  LOAD         big_i                   t180
+  1075                 LOADI         100                   t181
+  1076                    LT         t180       t181         t182
+  1077                  LOAD         big_counter                   t0
+  1078                 LOADI           1                   t1
+  1079                   ADD          t0        t1         t2
+  1080                  LOAD         big_i                   t0
+  1081                 LOADI           1                   t1
+  1082                   ADD          t0        t1         t2
+  1083                  LOAD         big_i                   t183
+  1084                 LOADI         100                   t184
+  1085                    LT         t183       t184         t185
+  1086                  LOAD         big_counter                   t0
+  1087                 LOADI           1                   t1
+  1088                   ADD          t0        t1         t2
+  1089                  LOAD         big_i                   t0
+  1090                 LOADI           1                   t1
+  1091                   ADD          t0        t1         t2
+  1092                  LOAD         big_i                   t186
+  1093                 LOADI         100                   t187
+  1094                    LT         t186       t187         t188
+  1095                  LOAD         big_counter                   t0
+  1096                 LOADI           1                   t1
+  1097                   ADD          t0        t1         t2
+  1098                  LOAD         big_i                   t0
+  1099                 LOADI           1                   t1
+  1100                   ADD          t0        t1         t2
+  1101                  LOAD         big_i                   t189
+  1102                 LOADI         100                   t190
+  1103                    LT         t189       t190         t191
+  1104                  LOAD         big_counter                   t0
+  1105                 LOADI           1                   t1
+  1106                   ADD          t0        t1         t2
+  1107                  LOAD         big_i                   t0
+  1108                 LOADI           1                   t1
+  1109                   ADD          t0        t1         t2
+  1110                  LOAD         big_i                   t192
+  1111                 LOADI         100                   t193
+  1112                    LT         t192       t193         t194
+  1113                  LOAD         big_counter                   t0
+  1114                 LOADI           1                   t1
+  1115                   ADD          t0        t1         t2
+  1116                  LOAD         big_i                   t0
+  1117                 LOADI           1                   t1
+  1118                   ADD          t0        t1         t2
+  1119                  LOAD         big_i                   t195
+  1120                 LOADI         100                   t196
+  1121                    LT         t195       t196         t197
+  1122                  LOAD         big_counter                   t0
+  1123                 LOADI           1                   t1
+  1124                   ADD          t0        t1         t2
+  1125                  LOAD         big_i                   t0
+  1126                 LOADI           1                   t1
+  1127                   ADD          t0        t1         t2
+  1128                  LOAD         big_i                   t198
+  1129                 LOADI         100                   t199
+  1130                    LT         t198       t199         t200
+  1131                  LOAD         big_counter                   t0
+  1132                 LOADI           1                   t1
+  1133                   ADD          t0        t1         t2
+  1134                  LOAD         big_i                   t0
+  1135                 LOADI           1                   t1
+  1136                   ADD          t0        t1         t2
+  1137                  LOAD         big_i                   t201
+  1138                 LOADI         100                   t202
+  1139                    LT         t201       t202         t203
+  1140                  LOAD         big_counter                   t0
+  1141                 LOADI           1                   t1
+  1142                   ADD          t0        t1         t2
+  1143                  LOAD         big_i                   t0
+  1144                 LOADI           1                   t1
+  1145                   ADD          t0        t1         t2
+  1146                  LOAD         big_i                   t204
+  1147                 LOADI         100                   t205
+  1148                    LT         t204       t205         t206
+  1149                  LOAD         big_counter                   t0
+  1150                 LOADI           1                   t1
+  1151                   ADD          t0        t1         t2
+  1152                  LOAD         big_i                   t0
+  1153                 LOADI           1                   t1
+  1154                   ADD          t0        t1         t2
+  1155                  LOAD         big_i                   t207
+  1156                 LOADI         100                   t208
+  1157                    LT         t207       t208         t209
+  1158                  LOAD         big_counter                   t0
+  1159                 LOADI           1                   t1
+  1160                   ADD          t0        t1         t2
+  1161                  LOAD         big_i                   t0
+  1162                 LOADI           1                   t1
+  1163                   ADD          t0        t1         t2
+  1164                  LOAD         big_i                   t210
+  1165                 LOADI         100                   t211
+  1166                    LT         t210       t211         t212
+  1167                  LOAD         big_counter                   t0
+  1168                 LOADI           1                   t1
+  1169                   ADD          t0        t1         t2
+  1170                  LOAD         big_i                   t0
+  1171                 LOADI           1                   t1
+  1172                   ADD          t0        t1         t2
+  1173                  LOAD         big_i                   t213
+  1174                 LOADI         100                   t214
+  1175                    LT         t213       t214         t215
+  1176                  LOAD         big_counter                   t0
+  1177                 LOADI           1                   t1
+  1178                   ADD          t0        t1         t2
+  1179                  LOAD         big_i                   t0
+  1180                 LOADI           1                   t1
+  1181                   ADD          t0        t1         t2
+  1182                  LOAD         big_i                   t216
+  1183                 LOADI         100                   t217
+  1184                    LT         t216       t217         t218
+  1185                  LOAD         big_counter                   t0
+  1186                 LOADI           1                   t1
+  1187                   ADD          t0        t1         t2
+  1188                  LOAD         big_i                   t0
+  1189                 LOADI           1                   t1
+  1190                   ADD          t0        t1         t2
+  1191                  LOAD         big_i                   t219
+  1192                 LOADI         100                   t220
+  1193                    LT         t219       t220         t221
+  1194                  LOAD         big_counter                   t0
+  1195                 LOADI           1                   t1
+  1196                   ADD          t0        t1         t2
+  1197                  LOAD         big_i                   t0
+  1198                 LOADI           1                   t1
+  1199                   ADD          t0        t1         t2
+  1200                  LOAD         big_i                   t222
+  1201                 LOADI         100                   t223
+  1202                    LT         t222       t223         t224
+  1203                  LOAD         big_counter                   t0
+  1204                 LOADI           1                   t1
+  1205                   ADD          t0        t1         t2
+  1206                  LOAD         big_i                   t0
+  1207                 LOADI           1                   t1
+  1208                   ADD          t0        t1         t2
+  1209                  LOAD         big_i                   t225
+  1210                 LOADI         100                   t226
+  1211                    LT         t225       t226         t227
+  1212                  LOAD         big_counter                   t0
+  1213                 LOADI           1                   t1
+  1214                   ADD          t0        t1         t2
+  1215                  LOAD         big_i                   t0
+  1216                 LOADI           1                   t1
+  1217                   ADD          t0        t1         t2
+  1218                  LOAD         big_i                   t228
+  1219                 LOADI         100                   t229
+  1220                    LT         t228       t229         t230
+  1221                  LOAD         big_counter                   t0
+  1222                 LOADI           1                   t1
+  1223                   ADD          t0        t1         t2
+  1224                  LOAD         big_i                   t0
+  1225                 LOADI           1                   t1
+  1226                   ADD          t0        t1         t2
+  1227                  LOAD         big_i                   t231
+  1228                 LOADI         100                   t232
+  1229                    LT         t231       t232         t233
+  1230                  LOAD         big_counter                   t0
+  1231                 LOADI           1                   t1
+  1232                   ADD          t0        t1         t2
+  1233                  LOAD         big_i                   t0
+  1234                 LOADI           1                   t1
+  1235                   ADD          t0        t1         t2
+  1236                  LOAD         big_i                   t234
+  1237                 LOADI         100                   t235
+  1238                    LT         t234       t235         t236
+  1239                  LOAD         big_counter                   t0
+  1240                 LOADI           1                   t1
+  1241                   ADD          t0        t1         t2
+  1242                  LOAD         big_i                   t0
+  1243                 LOADI           1                   t1
+  1244                   ADD          t0        t1         t2
+  1245                  LOAD         big_i                   t237
+  1246                 LOADI         100                   t238
+  1247                    LT         t237       t238         t239
+  1248                  LOAD         big_counter                   t0
+  1249                 LOADI           1                   t1
+  1250                   ADD          t0        t1         t2
+  1251                  LOAD         big_i                   t0
+  1252                 LOADI           1                   t1
+  1253                   ADD          t0        t1         t2
+  1254                  LOAD         big_i                   t240
+  1255                 LOADI         100                   t241
+  1256                    LT         t240       t241         t242
+  1257                  LOAD         big_counter                   t0
+  1258                 LOADI           1                   t1
+  1259                   ADD          t0        t1         t2
+  1260                  LOAD         big_i                   t0
+  1261                 LOADI           1                   t1
+  1262                   ADD          t0        t1         t2
+  1263                  LOAD         big_i                   t243
+  1264                 LOADI         100                   t244
+  1265                    LT         t243       t244         t245
+  1266                  LOAD         big_counter                   t0
+  1267                 LOADI           1                   t1
+  1268                   ADD          t0        t1         t2
+  1269                  LOAD         big_i                   t0
+  1270                 LOADI           1                   t1
+  1271                   ADD          t0        t1         t2
+  1272                  LOAD         big_i                   t246
+  1273                 LOADI         100                   t247
+  1274                    LT         t246       t247         t248
+  1275                  LOAD         big_counter                   t0
+  1276                 LOADI           1                   t1
+  1277                   ADD          t0        t1         t2
+  1278                  LOAD         big_i                   t0
+  1279                 LOADI           1                   t1
+  1280                   ADD          t0        t1         t2
+  1281                  LOAD         big_i                   t249
+  1282                 LOADI         100                   t250
+  1283                    LT         t249       t250         t251
+  1284                  LOAD         big_counter                   t0
+  1285                 LOADI           1                   t1
+  1286                   ADD          t0        t1         t2
+  1287                  LOAD         big_i                   t0
+  1288                 LOADI           1                   t1
+  1289                   ADD          t0        t1         t2
+  1290                  LOAD         big_i                   t252
+  1291                 LOADI         100                   t253
+  1292                    LT         t252       t253         t254
+  1293                  LOAD         big_counter                   t0
+  1294                 LOADI           1                   t1
+  1295                   ADD          t0        t1         t2
+  1296                  LOAD         big_i                   t0
+  1297                 LOADI           1                   t1
+  1298                   ADD          t0        t1         t2
+  1299                  LOAD         big_i                   t255
+  1300                 LOADI         100                   t256
+  1301                    LT         t255       t256         t257
+  1302                  LOAD         big_counter                   t0
+  1303                 LOADI           1                   t1
+  1304                   ADD          t0        t1         t2
+  1305                  LOAD         big_i                   t0
+  1306                 LOADI           1                   t1
+  1307                   ADD          t0        t1         t2
+  1308                  LOAD         big_i                   t258
+  1309                 LOADI         100                   t259
+  1310                    LT         t258       t259         t260
+  1311                  LOAD         big_counter                   t0
+  1312                 LOADI           1                   t1
+  1313                   ADD          t0        t1         t2
+  1314                  LOAD         big_i                   t0
+  1315                 LOADI           1                   t1
+  1316                   ADD          t0        t1         t2
+  1317                  LOAD         big_i                   t261
+  1318                 LOADI         100                   t262
+  1319                    LT         t261       t262         t263
+  1320                  LOAD         big_counter                   t0
+  1321                 LOADI           1                   t1
+  1322                   ADD          t0        t1         t2
+  1323                  LOAD         big_i                   t0
+  1324                 LOADI           1                   t1
+  1325                   ADD          t0        t1         t2
+  1326                  LOAD         big_i                   t264
+  1327                 LOADI         100                   t265
+  1328                    LT         t264       t265         t266
+  1329                  LOAD         big_counter                   t0
+  1330                 LOADI           1                   t1
+  1331                   ADD          t0        t1         t2
+  1332                  LOAD         big_i                   t0
+  1333                 LOADI           1                   t1
+  1334                   ADD          t0        t1         t2
+  1335                  LOAD         big_i                   t267
+  1336                 LOADI         100                   t268
+  1337                    LT         t267       t268         t269
+  1338                  LOAD         big_counter                   t0
+  1339                 LOADI           1                   t1
+  1340                   ADD          t0        t1         t2
+  1341                  LOAD         big_i                   t0
+  1342                 LOADI           1                   t1
+  1343                   ADD          t0        t1         t2
+  1344                  LOAD         big_i                   t270
+  1345                 LOADI         100                   t271
+  1346                    LT         t270       t271         t272
+  1347                  LOAD         big_counter                   t0
+  1348                 LOADI           1                   t1
+  1349                   ADD          t0        t1         t2
+  1350                  LOAD         big_i                   t0
+  1351                 LOADI           1                   t1
+  1352                   ADD          t0        t1         t2
+  1353                  LOAD         big_i                   t273
+  1354                 LOADI         100                   t274
+  1355                    LT         t273       t274         t275
+  1356                  LOAD         big_counter                   t0
+  1357                 LOADI           1                   t1
+  1358                   ADD          t0        t1         t2
+  1359                  LOAD         big_i                   t0
+  1360                 LOADI           1                   t1
+  1361                   ADD          t0        t1         t2
+  1362                  LOAD         big_i                   t276
+  1363                 LOADI         100                   t277
+  1364                    LT         t276       t277         t278
+  1365                  LOAD         big_counter                   t0
+  1366                 LOADI           1                   t1
+  1367                   ADD          t0        t1         t2
+  1368                  LOAD         big_i                   t0
+  1369                 LOADI           1                   t1
+  1370                   ADD          t0        t1         t2
+  1371                  LOAD         big_i                   t279
+  1372                 LOADI         100                   t280
+  1373                    LT         t279       t280         t281
+  1374                  LOAD         big_counter                   t0
+  1375                 LOADI           1                   t1
+  1376                   ADD          t0        t1         t2
+  1377                  LOAD         big_i                   t0
+  1378                 LOADI           1                   t1
+  1379                   ADD          t0        t1         t2
+  1380                  LOAD         big_i                   t282
+  1381                 LOADI         100                   t283
+  1382                    LT         t282       t283         t284
+  1383                  LOAD         big_counter                   t0
+  1384                 LOADI           1                   t1
+  1385                   ADD          t0        t1         t2
+  1386                  LOAD         big_i                   t0
+  1387                 LOADI           1                   t1
+  1388                   ADD          t0        t1         t2
+  1389                  LOAD         big_i                   t285
+  1390                 LOADI         100                   t286
+  1391                    LT         t285       t286         t287
+  1392                  LOAD         big_counter                   t0
+  1393                 LOADI           1                   t1
+  1394                   ADD          t0        t1         t2
+  1395                  LOAD         big_i                   t0
+  1396                 LOADI           1                   t1
+  1397                   ADD          t0        t1         t2
+  1398                  LOAD         big_i                   t288
+  1399                 LOADI         100                   t289
+  1400                    LT         t288       t289         t290
+  1401                  LOAD         big_counter                   t0
+  1402                 LOADI           1                   t1
+  1403                   ADD          t0        t1         t2
+  1404                  LOAD         big_i                   t0
+  1405                 LOADI           1                   t1
+  1406                   ADD          t0        t1         t2
+  1407                  LOAD         big_i                   t291
+  1408                 LOADI         100                   t292
+  1409                    LT         t291       t292         t293
+  1410                  LOAD         big_counter                   t0
+  1411                 LOADI           1                   t1
+  1412                   ADD          t0        t1         t2
+  1413                  LOAD         big_i                   t0
+  1414                 LOADI           1                   t1
+  1415                   ADD          t0        t1         t2
+  1416                  LOAD         big_i                   t294
+  1417                 LOADI         100                   t295
+  1418                    LT         t294       t295         t296
+  1419                  LOAD         big_counter                   t0
+  1420                 LOADI           1                   t1
+  1421                   ADD          t0        t1         t2
+  1422                  LOAD         big_i                   t0
+  1423                 LOADI           1                   t1
+  1424                   ADD          t0        t1         t2
+  1425                  LOAD         big_i                   t297
+  1426                 LOADI         100                   t298
+  1427                    LT         t297       t298         t299
+  1428                  LOAD         big_counter                   t0
+  1429                 LOADI           1                   t1
+  1430                   ADD          t0        t1         t2
+  1431                  LOAD         big_i                   t0
+  1432                 LOADI           1                   t1
+  1433                   ADD          t0        t1         t2
+  1434                  LOAD         big_i                   t300
+  1435                 LOADI         100                   t301
+  1436                    LT         t300       t301         t302
+  1437                  LOAD         big_counter                   t0
+  1438                  LOAD           a                   t0
+  1439                  LOAD           a                   t1
+  1440                   MUL          t0        t1         t2
+  1441                  LOAD           b                   t0
+  1442                  LOAD           b                   t1
+  1443                   MUL          t0        t1         t2
+  1444                  LOAD           b                   t3
+  1445                   MUL          t2        t3         t4
+  1446                  LOAD         final_a                   t0
+  1447                  LOAD         final_b                   t1
+  1448                   ADD          t0        t1         t2
+  1449                  LOAD         final_c                   t0
+  1450                  LOAD           a                   t1
+  1451                 LOADI           1                   t2
+  1452                   ADD          t1        t2         t3
+  1453                   DIV          t0        t3         t4
+  1454                  LOAD         final_d                   t0
+  1455                  LOAD           a                   t1
+  1456                   SUB          t0        t1         t2
+  1457                  LOAD           b                   t3
+  1458                   ADD          t2        t3         t4
+  1459                  LOAD         final_e                   t0
+  1460                 LOADI           1                   t0
+  1461                 LOADI           0                   t0
+  1462                  LOAD           z                   t0
+  1463                 LOADI          10                   t1
+  1464                    LE          t0        t1         t2
+  1465                  LOAD         zsum                   t0
+  1466                  LOAD           z                   t1
+  1467                   ADD          t0        t1         t2
+  1468                  LOAD           z                   t0
+  1469                 LOADI           2                   t1
+  1470                   ADD          t0        t1         t2
+  1471                  LOAD           z                   t3
+  1472                 LOADI          10                   t4
+  1473                    LE          t3        t4         t5
+  1474                  LOAD         zsum                   t0
+  1475                  LOAD           z                   t1
+  1476                   ADD          t0        t1         t2
+  1477                  LOAD           z                   t0
+  1478                 LOADI           2                   t1
+  1479                   ADD          t0        t1         t2
+  1480                  LOAD           z                   t6
+  1481                 LOADI          10                   t7
+  1482                    LE          t6        t7         t8
+  1483                  LOAD         zsum                   t0
+  1484                  LOAD           z                   t1
+  1485                   ADD          t0        t1         t2
+  1486                  LOAD           z                   t0
+  1487                 LOADI           2                   t1
+  1488                   ADD          t0        t1         t2
+  1489                  LOAD           z                   t9
+  1490                 LOADI          10                   t10
+  1491                    LE          t9       t10         t11
+  1492                  LOAD         zsum                   t0
+  1493                  LOAD           z                   t1
+  1494                   ADD          t0        t1         t2
+  1495                  LOAD           z                   t0
+  1496                 LOADI           2                   t1
+  1497                   ADD          t0        t1         t2
+  1498                  LOAD           z                   t12
+  1499                 LOADI          10                   t13
+  1500                    LE         t12       t13         t14
+  1501                  LOAD         zsum                   t0
+  1502                  LOAD           z                   t1
+  1503                   ADD          t0        t1         t2
+  1504                  LOAD           z                   t0
+  1505                 LOADI           2                   t1
+  1506                   ADD          t0        t1         t2
+  1507                  LOAD           z                   t15
+  1508                 LOADI          10                   t16
+  1509                    LE         t15       t16         t17
+  1510                  LOAD         zsum                   t0

@@ -1,0 +1,13 @@
+.vs/
+*.suo
+*.user
+*.sln.docstates
+x64/
+x86/
+Debug/
+Release/
+ipch/
+*.aps
+*.ncb
+*.opensdf
+*.sdf

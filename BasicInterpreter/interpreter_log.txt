@@ -1,0 +1,429 @@
+=== Interpreter log started ===
+INPUT: a = 5
+INPUT: b = 3
+ASSIGN: sum = 8
+ASSIGN: diff = 2
+ASSIGN: prod = 15
+ASSIGN: quot = 1
+ASSIGN: neg = -5
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+ASSIGN: expr1 = 14
+ASSIGN: expr2 = 8
+ASSIGN: expr3 = 1
+ASSIGN: expr4 = 2
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+ASSIGN: i = 1
+WHILE: entering loop
+PRINT: output to console
+ASSIGN: i = 2
+PRINT: output to console
+ASSIGN: i = 3
+PRINT: output to console
+ASSIGN: i = 4
+WHILE: exiting loop
+ASSIGN: x = 5
+WHILE: entering loop
+PRINT: output to console
+ASSIGN: x = 4
+PRINT: output to console
+ASSIGN: x = 3
+PRINT: output to console
+ASSIGN: x = 2
+PRINT: output to console
+ASSIGN: x = 1
+PRINT: output to console
+ASSIGN: x = 0
+WHILE: exiting loop
+ASSIGN: i = 5
+ASSIGN: sum_range = 0
+WHILE: entering loop
+WHILE: exiting loop
+PRINT: output to console
+ASSIGN: complex = 31
+ASSIGN: complex = 15
+PRINT: output to console
+IF: evaluating condition
+IF: condition true, executing THEN branch
+PRINT: output to console
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+INPUT: n = 5
+ASSIGN: factorial = 1
+ASSIGN: k = 1
+WHILE: entering loop
+ASSIGN: factorial = 1
+ASSIGN: k = 2
+ASSIGN: factorial = 2
+ASSIGN: k = 3
+ASSIGN: factorial = 6
+ASSIGN: k = 4
+ASSIGN: factorial = 24
+ASSIGN: k = 5
+ASSIGN: factorial = 120
+ASSIGN: k = 6
+WHILE: exiting loop
+PRINT: output to console
+INPUT: fib_n = 10
+ASSIGN: fib_a = 0
+ASSIGN: fib_b = 1
+ASSIGN: fib_i = 1
+WHILE: entering loop
+ASSIGN: fib_temp = 1
+ASSIGN: fib_a = 1
+ASSIGN: fib_b = 1
+ASSIGN: fib_i = 2
+ASSIGN: fib_temp = 2
+ASSIGN: fib_a = 1
+ASSIGN: fib_b = 2
+ASSIGN: fib_i = 3
+ASSIGN: fib_temp = 3
+ASSIGN: fib_a = 2
+ASSIGN: fib_b = 3
+ASSIGN: fib_i = 4
+ASSIGN: fib_temp = 5
+ASSIGN: fib_a = 3
+ASSIGN: fib_b = 5
+ASSIGN: fib_i = 5
+ASSIGN: fib_temp = 8
+ASSIGN: fib_a = 5
+ASSIGN: fib_b = 8
+ASSIGN: fib_i = 6
+ASSIGN: fib_temp = 13
+ASSIGN: fib_a = 8
+ASSIGN: fib_b = 13
+ASSIGN: fib_i = 7
+ASSIGN: fib_temp = 21
+ASSIGN: fib_a = 13
+ASSIGN: fib_b = 21
+ASSIGN: fib_i = 8
+ASSIGN: fib_temp = 34
+ASSIGN: fib_a = 21
+ASSIGN: fib_b = 34
+ASSIGN: fib_i = 9
+ASSIGN: fib_temp = 55
+ASSIGN: fib_a = 34
+ASSIGN: fib_b = 55
+ASSIGN: fib_i = 10
+ASSIGN: fib_temp = 89
+ASSIGN: fib_a = 55
+ASSIGN: fib_b = 89
+ASSIGN: fib_i = 11
+WHILE: exiting loop
+PRINT: output to console
+ASSIGN: unary1 = 5
+ASSIGN: unary2 = -2
+ASSIGN: unary3 = -8
+ASSIGN: unary4 = 15
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+PRINT: output to console
+ASSIGN: counter = 10
+WHILE: entering loop
+ASSIGN: counter = 9
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 8
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 7
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 6
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 5
+IF: evaluating condition
+IF: condition true, executing THEN branch
+PRINT: output to console
+ASSIGN: counter = 4
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 3
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 2
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 1
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+ASSIGN: counter = 0
+IF: evaluating condition
+IF: condition false, skipping THEN branch
+WHILE: exiting loop
+PRINT: output to console
+INPUT: n_sq = 4
+ASSIGN: sum_sq = 0
+ASSIGN: j = 1
+WHILE: entering loop
+ASSIGN: sq_temp = 1
+ASSIGN: sum_sq = 1
+ASSIGN: j = 2
+ASSIGN: sq_temp = 4
+ASSIGN: sum_sq = 5
+ASSIGN: j = 3
+ASSIGN: sq_temp = 9
+ASSIGN: sum_sq = 14
+ASSIGN: j = 4
+ASSIGN: sq_temp = 16
+ASSIGN: sum_sq = 30
+ASSIGN: j = 5
+WHILE: exiting loop
+PRINT: output to console
+INPUT: m = 3
+ASSIGN: diff_cube = 0
+ASSIGN: p = 1
+WHILE: entering loop
+ASSIGN: cube = 1
+ASSIGN: diff_cube = 1
+ASSIGN: p = 2
+ASSIGN: cube = 8
+ASSIGN: diff_cube = 9
+ASSIGN: p = 3
+ASSIGN: cube = 27
+ASSIGN: diff_cube = 36
+ASSIGN: p = 4
+WHILE: exiting loop
+PRINT: output to console
+ASSIGN: div_test = 1
+ASSIGN: check = 3
+PRINT: output to console
+PRINT: output to console
+ASSIGN: big_counter = 0
+ASSIGN: big_i = 0
+WHILE: entering loop
+ASSIGN: big_counter = 1
+ASSIGN: big_i = 1
+ASSIGN: big_counter = 2
+ASSIGN: big_i = 2
+ASSIGN: big_counter = 3
+ASSIGN: big_i = 3
+ASSIGN: big_counter = 4
+ASSIGN: big_i = 4
+ASSIGN: big_counter = 5
+ASSIGN: big_i = 5
+ASSIGN: big_counter = 6
+ASSIGN: big_i = 6
+ASSIGN: big_counter = 7
+ASSIGN: big_i = 7
+ASSIGN: big_counter = 8
+ASSIGN: big_i = 8
+ASSIGN: big_counter = 9
+ASSIGN: big_i = 9
+ASSIGN: big_counter = 10
+ASSIGN: big_i = 10
+ASSIGN: big_counter = 11
+ASSIGN: big_i = 11
+ASSIGN: big_counter = 12
+ASSIGN: big_i = 12
+ASSIGN: big_counter = 13
+ASSIGN: big_i = 13
+ASSIGN: big_counter = 14
+ASSIGN: big_i = 14
+ASSIGN: big_counter = 15
+ASSIGN: big_i = 15
+ASSIGN: big_counter = 16
+ASSIGN: big_i = 16
+ASSIGN: big_counter = 17
+ASSIGN: big_i = 17
+ASSIGN: big_counter = 18
+ASSIGN: big_i = 18
+ASSIGN: big_counter = 19
+ASSIGN: big_i = 19
+ASSIGN: big_counter = 20
+ASSIGN: big_i = 20
+ASSIGN: big_counter = 21
+ASSIGN: big_i = 21
+ASSIGN: big_counter = 22
+ASSIGN: big_i = 22
+ASSIGN: big_counter = 23
+ASSIGN: big_i = 23
+ASSIGN: big_counter = 24
+ASSIGN: big_i = 24
+ASSIGN: big_counter = 25
+ASSIGN: big_i = 25
+ASSIGN: big_counter = 26
+ASSIGN: big_i = 26
+ASSIGN: big_counter = 27
+ASSIGN: big_i = 27
+ASSIGN: big_counter = 28
+ASSIGN: big_i = 28
+ASSIGN: big_counter = 29
+ASSIGN: big_i = 29
+ASSIGN: big_counter = 30
+ASSIGN: big_i = 30
+ASSIGN: big_counter = 31
+ASSIGN: big_i = 31
+ASSIGN: big_counter = 32
+ASSIGN: big_i = 32
+ASSIGN: big_counter = 33
+ASSIGN: big_i = 33
+ASSIGN: big_counter = 34
+ASSIGN: big_i = 34
+ASSIGN: big_counter = 35
+ASSIGN: big_i = 35
+ASSIGN: big_counter = 36
+ASSIGN: big_i = 36
+ASSIGN: big_counter = 37
+ASSIGN: big_i = 37
+ASSIGN: big_counter = 38
+ASSIGN: big_i = 38
+ASSIGN: big_counter = 39
+ASSIGN: big_i = 39
+ASSIGN: big_counter = 40
+ASSIGN: big_i = 40
+ASSIGN: big_counter = 41
+ASSIGN: big_i = 41
+ASSIGN: big_counter = 42
+ASSIGN: big_i = 42
+ASSIGN: big_counter = 43
+ASSIGN: big_i = 43
+ASSIGN: big_counter = 44
+ASSIGN: big_i = 44
+ASSIGN: big_counter = 45
+ASSIGN: big_i = 45
+ASSIGN: big_counter = 46
+ASSIGN: big_i = 46
+ASSIGN: big_counter = 47
+ASSIGN: big_i = 47
+ASSIGN: big_counter = 48
+ASSIGN: big_i = 48
+ASSIGN: big_counter = 49
+ASSIGN: big_i = 49
+ASSIGN: big_counter = 50
+ASSIGN: big_i = 50
+ASSIGN: big_counter = 51
+ASSIGN: big_i = 51
+ASSIGN: big_counter = 52
+ASSIGN: big_i = 52
+ASSIGN: big_counter = 53
+ASSIGN: big_i = 53
+ASSIGN: big_counter = 54
+ASSIGN: big_i = 54
+ASSIGN: big_counter = 55
+ASSIGN: big_i = 55
+ASSIGN: big_counter = 56
+ASSIGN: big_i = 56
+ASSIGN: big_counter = 57
+ASSIGN: big_i = 57
+ASSIGN: big_counter = 58
+ASSIGN: big_i = 58
+ASSIGN: big_counter = 59
+ASSIGN: big_i = 59
+ASSIGN: big_counter = 60
+ASSIGN: big_i = 60
+ASSIGN: big_counter = 61
+ASSIGN: big_i = 61
+ASSIGN: big_counter = 62
+ASSIGN: big_i = 62
+ASSIGN: big_counter = 63
+ASSIGN: big_i = 63
+ASSIGN: big_counter = 64
+ASSIGN: big_i = 64
+ASSIGN: big_counter = 65
+ASSIGN: big_i = 65
+ASSIGN: big_counter = 66
+ASSIGN: big_i = 66
+ASSIGN: big_counter = 67
+ASSIGN: big_i = 67
+ASSIGN: big_counter = 68
+ASSIGN: big_i = 68
+ASSIGN: big_counter = 69
+ASSIGN: big_i = 69
+ASSIGN: big_counter = 70
+ASSIGN: big_i = 70
+ASSIGN: big_counter = 71
+ASSIGN: big_i = 71
+ASSIGN: big_counter = 72
+ASSIGN: big_i = 72
+ASSIGN: big_counter = 73
+ASSIGN: big_i = 73
+ASSIGN: big_counter = 74
+ASSIGN: big_i = 74
+ASSIGN: big_counter = 75
+ASSIGN: big_i = 75
+ASSIGN: big_counter = 76
+ASSIGN: big_i = 76
+ASSIGN: big_counter = 77
+ASSIGN: big_i = 77
+ASSIGN: big_counter = 78
+ASSIGN: big_i = 78
+ASSIGN: big_counter = 79
+ASSIGN: big_i = 79
+ASSIGN: big_counter = 80
+ASSIGN: big_i = 80
+ASSIGN: big_counter = 81
+ASSIGN: big_i = 81
+ASSIGN: big_counter = 82
+ASSIGN: big_i = 82
+ASSIGN: big_counter = 83
+ASSIGN: big_i = 83
+ASSIGN: big_counter = 84
+ASSIGN: big_i = 84
+ASSIGN: big_counter = 85
+ASSIGN: big_i = 85
+ASSIGN: big_counter = 86
+ASSIGN: big_i = 86
+ASSIGN: big_counter = 87
+ASSIGN: big_i = 87
+ASSIGN: big_counter = 88
+ASSIGN: big_i = 88
+ASSIGN: big_counter = 89
+ASSIGN: big_i = 89
+ASSIGN: big_counter = 90
+ASSIGN: big_i = 90
+ASSIGN: big_counter = 91
+ASSIGN: big_i = 91
+ASSIGN: big_counter = 92
+ASSIGN: big_i = 92
+ASSIGN: big_counter = 93
+ASSIGN: big_i = 93
+ASSIGN: big_counter = 94
+ASSIGN: big_i = 94
+ASSIGN: big_counter = 95
+ASSIGN: big_i = 95
+ASSIGN: big_counter = 96
+ASSIGN: big_i = 96
+ASSIGN: big_counter = 97
+ASSIGN: big_i = 97
+ASSIGN: big_counter = 98
+ASSIGN: big_i = 98
+ASSIGN: big_counter = 99
+ASSIGN: big_i = 99
+ASSIGN: big_counter = 100
+ASSIGN: big_i = 100
+WHILE: exiting loop
+PRINT: output to console
+ASSIGN: final_a = 25
+ASSIGN: final_b = 27
+ASSIGN: final_c = 52
+ASSIGN: final_d = 8
+ASSIGN: final_e = 6
+PRINT: output to console
+ASSIGN: z = 1
+ASSIGN: zsum = 0
+WHILE: entering loop
+ASSIGN: zsum = 1
+ASSIGN: z = 3
+ASSIGN: zsum = 4
+ASSIGN: z = 5
+ASSIGN: zsum = 9
+ASSIGN: z = 7
+ASSIGN: zsum = 16
+ASSIGN: z = 9
+ASSIGN: zsum = 25
+ASSIGN: z = 11
+WHILE: exiting loop
+PRINT: output to console
+END: program termination
+=== Interpreter log ended ===
